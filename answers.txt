@@ -4,14 +4,74 @@ DNS stands for Domain Name System,it helps our devices tofind the correct server
 fire wall is a network security system that acts as a barrier between trusted network systems and untrusted network systems.It monitors the data entering and leavingour devices.whiles  a loadbalancer is a software or a device that distributes incoming traffic across multiple servers so that a single server does not become overloaded.
 A web server is a software that stores website files and delivers them to users when they request a website through a browser and an application server is runs logic applications,processes request,communicates with databases and creates dynamic responses.Backend developers need application servers more,backend developers need it because it powers websites and can be used for logical runs.
 For system design,control and security reasons.Having an application server in between  brings a lot of benefit  in terms of control and security.
-It's a static website .
+It's a static website .MTN momo is a dynamic website becacause it displays content that can change based on the user,from a database or a users interaction.
 Frontend development is the visual aspect of a website such as the fonts,colours and layout.It's the part where users interact and see more meanwhile backend development is the invisible structure of a website .Backend developers create the server-side that powers apps and websites.I would choose the application srver because my security and database checks are in control and in a safe place.PART 3 --Client → Backend → Database → Backend → Client.
 PART 3  .The command line helps bakend developers to controla computer by typing text commands than the usual clicking of buttons and icons.
 Absolute path is the root of a filesystem but reletive path is the current working directory which depends on where you are.
 CLI is not replacing file manager but it's for  powerfull,faster and professional control of  systems.file manager cannot do many servers and developers tasks.
 It represents my home directory.$ represents a regular user.
-
-
+                          PART 2
++---------+
+| Client |
+| Browser |
++---------+
+         
++---------+
+| DNS |
+| Server |
++---------+
+│
+▼
++-----------+
+| Firewall |
++-----------+
+│
+▼
++---------------+
+| Load Balancer |
++---------------+
+│
+▼
++---------------+
+| Web Server |
++---------------+
+│
+▼
++--------------------+
+| Application Server |
++--------------------+
+│
+▼
++-----------+
+| Database |
++-----------+
+│
+▲
+│
++--------------------+
+| Application Server |
++--------------------+
+│
+▲
++---------------+
+| Web Server |
++---------------+
+│
+▲
++---------------+
+| Load Balancer |
++---------------+
+│
+▲
++-----------+
+| Firewall |
++-----------+
+│
+▲
++---------+
+| Client |
+| Browser |
++---------+
 
 
 
